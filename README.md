@@ -6,13 +6,7 @@
   <strong>Same Mathematical Problem. Different Digit Formats. Does the Model Give the Same Answer?</strong>
 </p>
 
-<p align="center">
-  ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
-  ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-  ![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-  ![Language](https://img.shields.io/badge/Language-Bengali-006A4E?style=for-the-badge)
-  ![Research](https://img.shields.io/badge/Research-LLM%20Evaluation-blueviolet?style=for-the-badge)
-</p>
+
 
 ---
 
