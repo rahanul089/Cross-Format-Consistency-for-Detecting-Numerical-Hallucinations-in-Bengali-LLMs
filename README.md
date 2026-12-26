@@ -422,7 +422,7 @@ The notebook produces structured experimental outputs.
 - **LaTeX tables:** Make research-paper preparation easier.
 - **Environment report:** Improve experimental reproducibility.
 
----
+--
 
 ## 🚀 Getting Started
 
